@@ -3,8 +3,11 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { ContentIdea, TrendAnalysis } from "../types";
 
 const getClient = () => {
-  return new GoogleGenAI({ apiKey: process.env.API_KEY as string });
+  return new GoogleGenAI({
+    apiKey: "AIzaSyDiT2HziFdkdFq55YhfbxPrLWnbnb38xSc"
+  });
 };
+
 
 export const researchTikTokTrends = async (profileName: string): Promise<TrendAnalysis> => {
   const ai = getClient();
