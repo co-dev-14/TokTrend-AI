@@ -1,0 +1,8 @@
+{
+  "name": "TokTrend AI - TikTok Content Researcher",
+  "description": "Sebuah aplikasi canggih untuk riset tren TikTok, pembuatan ide konten, dan penulisan skrip menggunakan Gemini AI dengan integrasi Google Search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
